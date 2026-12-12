@@ -13,8 +13,6 @@
 
 # OS
 .DS_Store
-.superpowers/sdd/
-
 
 # Angular CLI additions
 /tmp
@@ -43,10 +41,6 @@ yarn-error.log
 testem.log
 /typings
 Thumbs.db
-.cursor/
-.superpowers/
-AGENTS.md
-PROMPT-EVOLUCAO.md
 
 test-results/
 playwright-report/
